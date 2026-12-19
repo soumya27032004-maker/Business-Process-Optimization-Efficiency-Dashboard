@@ -1,0 +1,151 @@
+﻿Task ID,Process,Step,Department,Start Time,End Time,Cost (INR),Status,Owner,Duration Hours
+BP-0001,Order Fulfillment,Order Entry,Operations,2026-11-05 11:15,2026-11-05 11:35,27.81,Pending,John,0.33
+BP-0002,Order Fulfillment,Packing,Operations,2026-11-24 08:00,2026-11-24 08:15,44.08,Completed,John,0.25
+BP-0003,Customer Onboarding,Account Setup,Customer Service,2026-11-23 11:45,2026-11-23 12:30,116.18,Completed,Priya,0.75
+BP-0004,IT Service Request,Assignment,IT,2026-11-05 10:15,2026-11-05 13:15,57.07,Completed,Aarav,3.0
+BP-0005,Invoice Processing,Approval,Finance,2026-11-03 08:45,2026-11-03 09:30,136.64,Completed,John,0.75
+BP-0006,Invoice Processing,Reconciliation,Finance,2026-11-16 11:00,2026-11-16 11:10,43.49,Completed,Aarav,0.17
+BP-0007,Customer Onboarding,Application Review,Customer Service,2026-11-18 12:45,2026-11-18 13:30,60.6,Completed,Priya,0.75
+BP-0008,Invoice Processing,Invoice Receipt,Finance,2026-10-22 16:15,2026-10-22 16:35,62.43,In Progress,Mary,0.33
+BP-0009,Procurement,Vendor Check,Procurement,2026-11-11 08:15,2026-11-11 09:45,115.63,Completed,Aarav,1.5
+BP-0010,Customer Onboarding,Account Setup,Customer Service,2026-11-10 11:45,2026-11-10 12:15,129.32,Completed,Rahul,0.5
+BP-0011,Customer Onboarding,Document Check,Customer Service,2026-12-11 16:30,2026-12-11 17:30,68.55,Completed,Rahul,1.0
+BP-0012,Customer Onboarding,Document Check,Customer Service,2026-12-05 15:00,2026-12-05 16:00,122.64,Completed,Priya,1.0
+BP-0013,IT Service Request,User Confirmation,IT,2026-10-09 14:45,2026-10-09 15:30,73.51,Completed,John,0.75
+BP-0014,Order Fulfillment,Dispatch,Operations,2026-10-15 16:30,2026-10-15 17:30,57.52,Completed,Priya,1.0
+BP-0015,IT Service Request,Ticket Logging,IT,2026-11-03 16:15,2026-11-03 17:00,28.3,Completed,Mary,0.75
+BP-0016,Procurement,Purchase Order,Procurement,2026-10-26 10:30,2026-10-26 11:30,82.42,Pending,John,1.0
+BP-0017,Order Fulfillment,Packing,Operations,2026-11-11 15:00,2026-11-11 15:15,60.37,In Progress,Rahul,0.25
+BP-0018,Customer Onboarding,Application Review,Customer Service,2026-10-31 09:00,2026-10-31 10:00,117.0,In Progress,John,1.0
+BP-0019,Customer Onboarding,Document Check,Customer Service,2026-11-30 16:15,2026-11-30 16:35,124.05,Completed,Priya,0.33
+BP-0020,Procurement,Vendor Check,Procurement,2026-11-09 14:30,2026-11-09 15:00,79.7,Completed,Priya,0.5
+BP-0021,Order Fulfillment,Inventory Check,Operations,2026-10-03 16:15,2026-10-03 17:00,15.9,Completed,Aarav,0.75
+BP-0022,Customer Onboarding,Application Review,Customer Service,2026-10-05 13:00,2026-10-05 13:45,49.81,Completed,John,0.75
+BP-0023,Customer Onboarding,Account Setup,Customer Service,2026-12-13 15:15,2026-12-13 16:15,115.94,Completed,Aarav,1.0
+BP-0024,IT Service Request,Assignment,IT,2026-11-24 14:45,2026-11-24 16:15,21.77,Completed,Mary,1.5
+BP-0025,Order Fulfillment,Order Entry,Operations,2026-11-21 13:00,2026-11-21 13:20,38.78,Completed,Neha,0.33
+BP-0026,Customer Onboarding,Data Entry,Customer Service,2026-11-29 11:00,2026-11-29 11:30,122.67,Completed,Aarav,0.5
+BP-0027,Procurement,Request Review,Procurement,2026-10-12 11:15,2026-10-12 11:45,75.17,Pending,Aarav,0.5
+BP-0028,Customer Onboarding,Approval,Customer Service,2026-10-01 14:30,2026-10-01 16:30,113.14,Completed,Mary,2.0
+BP-0029,Procurement,Approval,Procurement,2026-10-20 11:30,2026-10-20 11:50,22.31,Pending,Aarav,0.33
+BP-0030,Invoice Processing,Invoice Receipt,Finance,2026-10-07 15:15,2026-10-07 15:30,78.48,Pending,Aarav,0.25
+BP-0031,Procurement,Request Review,Procurement,2026-10-31 14:00,2026-10-31 17:00,86.21,Completed,Aarav,3.0
+BP-0032,Procurement,Request Review,Procurement,2026-11-23 16:30,2026-11-23 18:30,40.53,Completed,Priya,2.0
+BP-0033,Invoice Processing,Payment Entry,Finance,2026-10-17 12:45,2026-10-17 13:15,108.98,Completed,Neha,0.5
+BP-0034,Procurement,Purchase Order,Procurement,2026-10-13 09:15,2026-10-13 10:00,31.56,Completed,Aarav,0.75
+BP-0035,Customer Onboarding,Data Entry,Customer Service,2026-11-06 10:45,2026-11-06 12:15,102.94,Completed,Mary,1.5
+BP-0036,Procurement,Request Review,Procurement,2026-12-10 12:00,2026-12-10 14:00,31.79,Completed,Aarav,2.0
+BP-0037,Procurement,Vendor Check,Procurement,2026-11-04 12:15,2026-11-04 13:15,40.45,Completed,Rahul,1.0
+BP-0038,Procurement,Approval,Procurement,2026-11-02 08:00,2026-11-02 08:45,118.67,Completed,Rahul,0.75
+BP-0039,Customer Onboarding,Data Entry,Customer Service,2026-10-21 15:45,2026-10-21 16:30,28.98,In Progress,Mary,0.75
+BP-0040,Customer Onboarding,Account Setup,Customer Service,2026-10-05 13:15,2026-10-05 13:45,20.23,Completed,Aarav,0.5
+BP-0041,Invoice Processing,Data Validation,Finance,2026-11-01 09:30,2026-11-01 10:30,125.52,Completed,John,1.0
+BP-0042,Customer Onboarding,Document Check,Customer Service,2026-10-21 10:45,2026-10-21 10:55,107.07,Completed,Neha,0.17
+BP-0043,Customer Onboarding,Data Entry,Customer Service,2026-10-21 09:45,2026-10-21 11:15,122.32,Completed,Neha,1.5
+BP-0044,Invoice Processing,Approval,Finance,2026-10-30 11:00,2026-10-30 12:00,64.81,Completed,Aarav,1.0
+BP-0045,Invoice Processing,Approval,Finance,2026-12-05 14:30,2026-12-05 16:30,29.42,In Progress,Priya,2.0
+BP-0046,Procurement,Quotation,Procurement,2026-10-05 09:45,2026-10-05 10:15,113.3,Completed,John,0.5
+BP-0047,Order Fulfillment,Picking,Operations,2026-12-13 11:30,2026-12-13 11:40,69.51,Completed,John,0.17
+BP-0048,Customer Onboarding,Data Entry,Customer Service,2026-11-25 09:30,2026-11-25 10:15,97.92,Completed,Rahul,0.75
+BP-0049,Procurement,Quotation,Procurement,2026-11-22 13:45,2026-11-22 14:45,84.3,Completed,Mary,1.0
+BP-0050,IT Service Request,Triage,IT,2026-12-12 12:45,2026-12-12 13:30,15.05,Completed,Neha,0.75
+BP-0051,Procurement,Purchase Order,Procurement,2026-11-11 15:45,2026-11-11 16:15,41.71,Completed,Mary,0.5
+BP-0052,Customer Onboarding,Application Review,Customer Service,2026-11-06 16:30,2026-11-06 16:45,134.0,Completed,Rahul,0.25
+BP-0053,Customer Onboarding,Document Check,Customer Service,2026-10-19 08:00,2026-10-19 08:20,74.39,Pending,Aarav,0.33
+BP-0054,IT Service Request,Resolution,IT,2026-12-13 11:45,2026-12-13 12:30,45.5,Completed,Aarav,0.75
+BP-0055,Order Fulfillment,Picking,Operations,2026-10-29 10:45,2026-10-29 11:00,46.15,Pending,Neha,0.25
+BP-0056,Customer Onboarding,Approval,Customer Service,2026-12-07 16:30,2026-12-07 19:30,126.43,Completed,Mary,3.0
+BP-0057,Procurement,Approval,Procurement,2026-12-10 15:15,2026-12-10 16:15,74.33,Completed,Priya,1.0
+BP-0058,Invoice Processing,Reconciliation,Finance,2026-12-02 11:30,2026-12-02 12:00,104.19,Completed,Rahul,0.5
+BP-0059,Invoice Processing,Reconciliation,Finance,2026-10-11 10:15,2026-10-11 10:35,101.74,Completed,Aarav,0.33
+BP-0060,IT Service Request,Resolution,IT,2026-11-12 16:45,2026-11-12 17:15,40.85,Completed,John,0.5
+BP-0061,Order Fulfillment,Packing,Operations,2026-11-18 15:00,2026-11-18 18:00,52.33,Completed,Neha,3.0
+BP-0062,Procurement,Purchase Order,Procurement,2026-10-29 15:15,2026-10-29 15:45,75.71,Completed,Mary,0.5
+BP-0063,IT Service Request,Triage,IT,2026-11-29 10:00,2026-11-29 12:00,88.99,Completed,Aarav,2.0
+BP-0064,IT Service Request,Triage,IT,2026-11-29 10:00,2026-11-29 10:20,55.92,Completed,Rahul,0.33
+BP-0065,IT Service Request,Assignment,IT,2026-11-23 12:00,2026-11-23 12:45,108.63,Completed,Rahul,0.75
+BP-0066,Customer Onboarding,Application Review,Customer Service,2026-10-06 08:15,2026-10-06 08:35,17.55,Completed,Priya,0.33
+BP-0067,IT Service Request,Ticket Logging,IT,2026-12-12 11:45,2026-12-12 12:45,110.86,Completed,John,1.0
+BP-0068,Order Fulfillment,Verification,Operations,2026-11-09 09:00,2026-11-09 11:00,86.97,In Progress,Neha,2.0
+BP-0069,IT Service Request,Triage,IT,2026-10-10 11:00,2026-10-10 12:00,52.7,Completed,Aarav,1.0
+BP-0070,Procurement,Request Review,Procurement,2026-11-14 16:45,2026-11-14 17:45,23.62,Completed,Aarav,1.0
+BP-0071,IT Service Request,Resolution,IT,2026-10-14 14:30,2026-10-14 15:15,118.59,Completed,Neha,0.75
+BP-0072,Customer Onboarding,Account Setup,Customer Service,2026-11-04 16:45,2026-11-04 17:15,118.22,Completed,Rahul,0.5
+BP-0073,Customer Onboarding,Application Review,Customer Service,2026-11-05 15:15,2026-11-05 16:15,86.23,Completed,Rahul,1.0
+BP-0074,Order Fulfillment,Picking,Operations,2026-11-11 10:45,2026-11-11 11:05,114.73,Completed,John,0.33
+BP-0075,Invoice Processing,Reconciliation,Finance,2026-10-02 16:15,2026-10-02 16:30,105.01,Completed,Priya,0.25
+BP-0076,IT Service Request,Resolution,IT,2026-11-27 08:00,2026-11-27 08:30,65.55,Completed,Mary,0.5
+BP-0077,Procurement,Quotation,Procurement,2026-11-30 16:30,2026-11-30 17:00,108.24,Completed,Mary,0.5
+BP-0078,IT Service Request,Assignment,IT,2026-11-09 12:15,2026-11-09 12:30,39.07,Completed,John,0.25
+BP-0079,Customer Onboarding,Document Check,Customer Service,2026-10-28 15:30,2026-10-28 16:30,137.08,Completed,Rahul,1.0
+BP-0080,Order Fulfillment,Verification,Operations,2026-11-07 11:30,2026-11-07 11:50,16.77,Completed,Rahul,0.33
+BP-0081,Order Fulfillment,Order Entry,Operations,2026-12-10 12:15,2026-12-10 13:00,109.1,Completed,Aarav,0.75
+BP-0082,Procurement,Quotation,Procurement,2026-11-30 15:45,2026-11-30 16:15,135.69,Completed,Neha,0.5
+BP-0083,Order Fulfillment,Order Entry,Operations,2026-11-21 15:00,2026-11-21 15:45,100.81,Completed,John,0.75
+BP-0084,Invoice Processing,Invoice Receipt,Finance,2026-11-01 09:45,2026-11-01 10:30,113.84,Completed,John,0.75
+BP-0085,IT Service Request,Resolution,IT,2026-11-26 12:45,2026-11-26 13:15,92.63,Completed,Mary,0.5
+BP-0086,Order Fulfillment,Verification,Operations,2026-10-28 12:00,2026-10-28 12:20,36.73,Completed,Aarav,0.33
+BP-0087,IT Service Request,Resolution,IT,2026-11-30 12:00,2026-11-30 12:20,103.37,Completed,Neha,0.33
+BP-0088,Order Fulfillment,Dispatch,Operations,2026-10-30 12:15,2026-10-30 12:45,83.07,Completed,Rahul,0.5
+BP-0089,Customer Onboarding,Application Review,Customer Service,2026-10-08 10:30,2026-10-08 11:15,118.03,In Progress,Neha,0.75
+BP-0090,Order Fulfillment,Picking,Operations,2026-11-08 14:30,2026-11-08 15:15,76.72,Completed,Aarav,0.75
+BP-0091,IT Service Request,Assignment,IT,2026-11-02 08:00,2026-11-02 08:20,99.29,Pending,John,0.33
+BP-0092,Order Fulfillment,Dispatch,Operations,2026-11-04 08:15,2026-11-04 09:00,96.44,In Progress,Priya,0.75
+BP-0093,Procurement,Approval,Procurement,2026-12-02 09:45,2026-12-02 10:15,56.66,Completed,Priya,0.5
+BP-0094,Invoice Processing,Payment Entry,Finance,2026-12-03 12:45,2026-12-03 14:15,83.76,Completed,Rahul,1.5
+BP-0095,Invoice Processing,Approval,Finance,2026-10-15 14:00,2026-10-15 15:00,82.82,Completed,Priya,1.0
+BP-0096,Procurement,Quotation,Procurement,2026-12-03 15:00,2026-12-03 15:20,83.65,In Progress,Neha,0.33
+BP-0097,IT Service Request,Ticket Logging,IT,2026-10-04 11:15,2026-10-04 11:45,16.71,Completed,Priya,0.5
+BP-0098,Order Fulfillment,Picking,Operations,2026-10-16 10:45,2026-10-16 12:45,51.48,Completed,Neha,2.0
+BP-0099,IT Service Request,Resolution,IT,2026-11-01 15:15,2026-11-01 15:45,130.23,Completed,Priya,0.5
+BP-0100,Order Fulfillment,Inventory Check,Operations,2026-11-23 13:30,2026-11-23 15:00,50.35,Completed,John,1.5
+BP-0101,Procurement,Approval,Procurement,2026-10-20 15:45,2026-10-20 16:15,83.99,Completed,Neha,0.5
+BP-0102,Invoice Processing,Data Validation,Finance,2026-10-31 14:15,2026-10-31 15:45,66.35,Completed,Neha,1.5
+BP-0103,IT Service Request,Resolution,IT,2026-10-20 15:00,2026-10-20 15:15,135.67,Completed,Aarav,0.25
+BP-0104,IT Service Request,Ticket Logging,IT,2026-12-07 15:00,2026-12-07 16:00,66.25,Completed,Priya,1.0
+BP-0105,Order Fulfillment,Picking,Operations,2026-11-03 13:45,2026-11-03 14:30,121.47,Pending,John,0.75
+BP-0106,IT Service Request,Assignment,IT,2026-12-02 16:00,2026-12-02 16:45,44.35,Completed,Rahul,0.75
+BP-0107,Customer Onboarding,Application Review,Customer Service,2026-11-25 09:00,2026-11-25 09:30,101.75,In Progress,Aarav,0.5
+BP-0108,Invoice Processing,Invoice Receipt,Finance,2026-11-07 13:30,2026-11-07 14:00,45.52,Completed,Mary,0.5
+BP-0109,Customer Onboarding,Document Check,Customer Service,2026-10-23 09:45,2026-10-23 10:30,45.1,In Progress,Priya,0.75
+BP-0110,Customer Onboarding,Approval,Customer Service,2026-11-02 15:30,2026-11-02 16:30,127.36,Completed,Rahul,1.0
+BP-0111,Procurement,Vendor Check,Procurement,2026-10-10 15:30,2026-10-10 19:30,52.39,In Progress,Mary,4.0
+BP-0112,Invoice Processing,Payment Entry,Finance,2026-11-08 11:45,2026-11-08 13:15,28.33,Completed,Rahul,1.5
+BP-0113,Procurement,Quotation,Procurement,2026-11-07 08:45,2026-11-07 09:15,85.74,Completed,Mary,0.5
+BP-0114,Order Fulfillment,Packing,Operations,2026-12-03 12:15,2026-12-03 13:00,59.04,Completed,John,0.75
+BP-0115,Invoice Processing,Data Validation,Finance,2026-10-13 08:30,2026-10-13 09:30,19.17,Completed,Priya,1.0
+BP-0116,Order Fulfillment,Inventory Check,Operations,2026-11-11 14:15,2026-11-11 14:35,113.31,Pending,Rahul,0.33
+BP-0117,Procurement,Purchase Order,Procurement,2026-11-04 10:30,2026-11-04 12:30,133.02,In Progress,Rahul,2.0
+BP-0118,Invoice Processing,Invoice Receipt,Finance,2026-11-29 09:15,2026-11-29 10:15,43.2,Completed,Mary,1.0
+BP-0119,IT Service Request,User Confirmation,IT,2026-11-16 09:45,2026-11-16 09:55,82.07,Completed,Mary,0.17
+BP-0120,Invoice Processing,Reconciliation,Finance,2026-11-18 13:00,2026-11-18 14:00,73.93,Completed,John,1.0
+BP-0121,Invoice Processing,Reconciliation,Finance,2026-10-29 09:45,2026-10-29 11:45,52.77,Completed,Priya,2.0
+BP-0122,Order Fulfillment,Order Entry,Operations,2026-11-08 15:00,2026-11-08 15:15,125.91,Completed,Neha,0.25
+BP-0123,Invoice Processing,Reconciliation,Finance,2026-11-23 10:45,2026-11-23 11:45,119.21,Completed,Rahul,1.0
+BP-0124,Order Fulfillment,Dispatch,Operations,2026-11-17 11:45,2026-11-17 12:15,44.51,Completed,Mary,0.5
+BP-0125,Invoice Processing,Reconciliation,Finance,2026-11-15 08:45,2026-11-15 09:15,136.03,In Progress,Neha,0.5
+BP-0126,Order Fulfillment,Dispatch,Operations,2026-10-28 08:00,2026-10-28 09:00,45.45,Completed,John,1.0
+BP-0127,Customer Onboarding,Application Review,Customer Service,2026-12-10 11:15,2026-12-10 12:45,44.12,Pending,John,1.5
+BP-0128,Order Fulfillment,Inventory Check,Operations,2026-10-19 10:30,2026-10-19 12:00,28.74,Pending,Priya,1.5
+BP-0129,Order Fulfillment,Inventory Check,Operations,2026-10-31 13:00,2026-10-31 13:20,21.55,Pending,John,0.33
+BP-0130,Order Fulfillment,Dispatch,Operations,2026-10-09 15:45,2026-10-09 16:45,79.15,Completed,John,1.0
+BP-0131,Customer Onboarding,Account Setup,Customer Service,2026-10-06 16:30,2026-10-06 17:00,135.5,Completed,Neha,0.5
+BP-0132,IT Service Request,Resolution,IT,2026-10-14 15:45,2026-10-14 16:00,25.1,Completed,Aarav,0.25
+BP-0133,Customer Onboarding,Data Entry,Customer Service,2026-12-14 16:30,2026-12-14 17:00,89.67,Completed,John,0.5
+BP-0134,Procurement,Approval,Procurement,2026-10-13 09:15,2026-10-13 09:45,126.01,Completed,Neha,0.5
+BP-0135,IT Service Request,Resolution,IT,2026-10-13 13:45,2026-10-13 14:15,46.86,In Progress,Mary,0.5
+BP-0136,IT Service Request,Ticket Logging,IT,2026-10-12 09:00,2026-10-12 09:30,108.07,Completed,Priya,0.5
+BP-0137,Procurement,Request Review,Procurement,2026-12-11 16:30,2026-12-11 17:30,66.35,Pending,Neha,1.0
+BP-0138,Order Fulfillment,Inventory Check,Operations,2026-11-09 13:00,2026-11-09 13:45,41.59,Completed,Priya,0.75
+BP-0139,Order Fulfillment,Inventory Check,Operations,2026-12-11 13:00,2026-12-11 14:00,86.76,Pending,John,1.0
+BP-0140,Procurement,Purchase Order,Procurement,2026-12-11 08:30,2026-12-11 08:40,49.16,Pending,Rahul,0.17
+BP-0141,Invoice Processing,Invoice Receipt,Finance,2026-10-24 10:45,2026-10-24 11:00,107.62,In Progress,Aarav,0.25
+BP-0142,Procurement,Vendor Check,Procurement,2026-11-18 14:45,2026-11-18 15:15,61.26,Pending,John,0.5
+BP-0143,Procurement,Request Review,Procurement,2026-10-07 10:15,2026-10-07 11:15,21.22,Completed,Neha,1.0
+BP-0144,IT Service Request,Resolution,IT,2026-11-26 14:30,2026-11-26 14:50,79.04,Completed,Aarav,0.33
+BP-0145,Invoice Processing,Reconciliation,Finance,2026-12-02 16:30,2026-12-02 16:40,64.41,Completed,Aarav,0.17
+BP-0146,Customer Onboarding,Data Entry,Customer Service,2026-10-28 10:30,2026-10-28 11:00,30.0,Completed,Neha,0.5
+BP-0147,Customer Onboarding,Document Check,Customer Service,2026-11-18 16:15,2026-11-18 17:00,119.17,Pending,Aarav,0.75
+BP-0148,IT Service Request,Ticket Logging,IT,2026-11-25 08:45,2026-11-25 10:45,122.76,Completed,John,2.0
+BP-0149,IT Service Request,Resolution,IT,2026-11-07 09:45,2026-11-07 09:55,55.6,Pending,John,0.17
+BP-0150,IT Service Request,Assignment,IT,2026-10-12 14:00,2026-10-12 14:20,88.61,Completed,Neha,0.33

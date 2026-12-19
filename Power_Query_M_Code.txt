@@ -1,0 +1,43 @@
+let
+    Source = Csv.Document(
+        File.Contents("C:\REPLACE_WITH_YOUR_FOLDER\process_data.csv"),
+        [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+    ),
+    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    ChangedTypes = Table.TransformColumnTypes(
+        PromotedHeaders,
+        {
+            {"Task ID", type text},
+            {"Process", type text},
+            {"Step", type text},
+            {"Department", type text},
+            {"Start Time", type datetime},
+            {"End Time", type datetime},
+            {"Cost (INR)", Currency.Type},
+            {"Status", type text},
+            {"Owner", type text},
+            {"Duration Hours", type number}
+        }
+    ),
+    CleanedText = Table.TransformColumns(
+        ChangedTypes,
+        {
+            {"Process", Text.Trim, type text},
+            {"Step", Text.Trim, type text},
+            {"Department", Text.Trim, type text},
+            {"Status", Text.Trim, type text},
+            {"Owner", Text.Trim, type text}
+        }
+    ),
+    AddedDuration = Table.AddColumn(
+        CleanedText,
+        "Duration Hours Recalculated",
+        each Duration.TotalHours([End Time] - [Start Time]),
+        type number
+    ),
+    ValidatedRows = Table.SelectRows(
+        AddedDuration,
+        each [Start Time] <> null and [End Time] <> null and [End Time] >= [Start Time]
+    )
+in
+    ValidatedRows

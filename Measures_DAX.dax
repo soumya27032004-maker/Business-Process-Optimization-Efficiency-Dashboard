@@ -1,0 +1,41 @@
+// Create these measures in Power BI after loading the ProcessData table.
+Total Tasks = COUNTROWS(ProcessData)
+
+Completed Tasks =
+CALCULATE([Total Tasks], ProcessData[Status] = "Completed")
+
+Completion Rate =
+DIVIDE([Completed Tasks], [Total Tasks], 0)
+
+Average Step Time (Hours) =
+AVERAGE(ProcessData[Duration Hours])
+
+Total Process Cost (INR) =
+SUM(ProcessData[Cost (INR)])
+
+Average Cost per Task (INR) =
+DIVIDE([Total Process Cost (INR)], [Total Tasks], 0)
+
+Pending Tasks =
+CALCULATE([Total Tasks], ProcessData[Status] = "Pending")
+
+In Progress Tasks =
+CALCULATE([Total Tasks], ProcessData[Status] = "In Progress")
+
+Longest Step (Hours) =
+MAX(ProcessData[Duration Hours])
+
+Completed Cost (INR) =
+CALCULATE([Total Process Cost (INR)], ProcessData[Status] = "Completed")
+
+// Optional process-level count; use only if each Task ID represents one process instance.
+Unique Process Instances =
+DISTINCTCOUNT(ProcessData[Task ID])
+
+// Simple descriptive flag for steps whose average duration exceeds overall average.
+Step Bottleneck Flag =
+VAR StepAvg = [Average Step Time (Hours)]
+VAR OverallAvg =
+    CALCULATE([Average Step Time (Hours)], ALL(ProcessData[Step]))
+RETURN
+    IF(StepAvg > OverallAvg, "Above average duration", "At or below average")
